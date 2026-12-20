@@ -1,5 +1,5 @@
 context:
-  version: "1.114.1"
+  version: "1.114.2"
 
 package:
   name: litellm
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/litellm/litellm-${{ version }}.tar.gz
-  sha256: 26276d385217b21098baee50ddea08d0a33ac29b5bf2490767a8fac7ab4e0174
+  sha256: 764a5fede67e2a75407ca56e3fb4a53d632a60d43724c927274421c59f885a1c
 
 build:
   skip: match(python, '<3.11') or match(python, '>=3.16')
